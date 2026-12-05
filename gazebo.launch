@@ -1,0 +1,27 @@
+<launch>
+
+  <!-- Load robot -->
+  <param name="robot_description"
+         textfile="$(find parking_platform_description)/urdf/platform.urdf" />
+
+  <!-- Start Gazebo -->
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name"
+         value="$(find parking_platform_description)/worlds/parking_lot.world"/>
+    <arg name="paused" value="false"/>
+    <arg name="use_sim_time" value="true"/>
+    <arg name="gui" value="true"/>
+  </include>
+
+  <!-- Spawn robot -->
+  <node name="spawn_urdf"
+        pkg="gazebo_ros"
+        type="spawn_model"
+        args="-param robot_description -urdf -model square_platform -x -4.0 -y 0.0 -z 0.2"/>
+
+  <!-- Robot state publisher -->
+  <node name="robot_state_publisher"
+        pkg="robot_state_publisher"
+        type="robot_state_publisher"/>
+
+</launch>

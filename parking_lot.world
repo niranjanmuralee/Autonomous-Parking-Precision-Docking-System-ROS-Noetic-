@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="parking_6_slots">
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+
+    <model name="div_0"><pose>0 6.5 0.75 0 0 0</pose><static>true</static><link name="l"><visual name="v"><geometry><box><size>0.2 3 1.5</size></box></geometry></visual><collision name="c"><geometry><box><size>0.2 3 1.5</size></box></geometry></collision></link></model>
+    <model name="div_1"><pose>4 6.5 0.75 0 0 0</pose><static>true</static><link name="l"><visual name="v"><geometry><box><size>0.2 3 1.5</size></box></geometry></visual><collision name="c"><geometry><box><size>0.2 3 1.5</size></box></geometry></collision></link></model>
+    <model name="div_2"><pose>8 6.5 0.75 0 0 0</pose><static>true</static><link name="l"><visual name="v"><geometry><box><size>0.2 3 1.5</size></box></geometry></visual><collision name="c"><geometry><box><size>0.2 3 1.5</size></box></geometry></collision></link></model>
+    <model name="div_3"><pose>12 6.5 0.75 0 0 0</pose><static>true</static><link name="l"><visual name="v"><geometry><box><size>0.2 3 1.5</size></box></geometry></visual><collision name="c"><geometry><box><size>0.2 3 1.5</size></box></geometry></collision></link></model>
+    <model name="div_4"><pose>16 6.5 0.75 0 0 0</pose><static>true</static><link name="l"><visual name="v"><geometry><box><size>0.2 3 1.5</size></box></geometry></visual><collision name="c"><geometry><box><size>0.2 3 1.5</size></box></geometry></collision></link></model>
+    <model name="div_5"><pose>20 6.5 0.75 0 0 0</pose><static>true</static><link name="l"><visual name="v"><geometry><box><size>0.2 3 1.5</size></box></geometry></visual><collision name="c"><geometry><box><size>0.2 3 1.5</size></box></geometry></collision></link></model>
+    <model name="div_6"><pose>24 6.5 0.75 0 0 0</pose><static>true</static><link name="l"><visual name="v"><geometry><box><size>0.2 3 1.5</size></box></geometry></visual><collision name="c"><geometry><box><size>0.2 3 1.5</size></box></geometry></collision></link></model>
+
+    <model name="back_wall">
+      <pose>12 8.0 0.75 0 0 0</pose>
+      <static>true</static>
+      <link name="l">
+        <visual name="v">
+          <geometry><box><size>24.2 0.2 1.5</size></box></geometry>
+          <material><script><name>Gazebo/Bricks</name></script></material>
+        </visual>
+        <collision name="c">
+          <geometry><box><size>24.2 0.2 1.5</size></box></geometry>
+        </collision>
+      </link>
+    </model>
+  </world>
+</sdf>
